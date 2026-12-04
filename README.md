@@ -29,3 +29,6 @@ Netlify ejecuta `npm run build` y publica `dist`. `netlify.toml` incluye esa con
 - `src/App.css`: estilos del diseño original y ajustes responsive.
 
 [Documentación de Crypto.com](https://exchange-developer.crypto.com/exchange/v1/docs/api/rest-single-page/). Endpoint: `https://api.crypto.com/exchange/v1/public/get-tickers`.
+
+
+Actualización visual: se recuperaron los estilos originales de la entrega de 2024. Los ajustes necesarios para pantallas pequeñas, accesibilidad y estados de la API están separados en `src/ajustes.css`.

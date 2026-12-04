@@ -1,0 +1,45 @@
+/* App.css contiene los estilos recuperados del Batabit publicado en 2024.
+   Aquí sólo adaptamos esos estilos a los datos reales y a pantallas pequeñas. */
+body { background:#fff; color:var(--warm-black); }
+header { justify-items:center; }
+header, .main-product-detail, .bitcoin-img-container { min-width:0; }
+.product-detail--title { min-width:0; }
+header img { justify-self:start; }
+.header--title-container { max-width:560px; }
+.header--title-container .header--button { box-shadow:0 4px 8px #59491e33; }
+.main-exchange-container--title { max-width:900px; }
+.main-table-container { max-width:560px; height:auto; overflow:visible; margin-bottom:60px; padding:0 12px; }
+.main-currency-table { width:100%; min-width:0; max-width:none; height:auto; }
+.quotes-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:14px; }
+.main-currency-table .currency-table--title { margin:0; color:#9d5300; }
+.quote-note, .source { font-size:1.2rem; line-height:1.7; color:#625d59; margin:12px 0; }
+.table-scroll { overflow-x:auto; }
+.currency-table--container table { width:100%; border-spacing:2px; }
+.currency-table--container caption { text-align:left; font-size:1.1rem; padding:8px 0; color:#625d59; }
+.currency-table--container thead th { text-align:left; font-size:1.1rem; padding:12px 8px; color:#625d59; font-weight:500; }
+.currency-table--container tbody th { width:35%; padding:12px; font-size:1.6rem; font-weight:500; color:#625d59; background:#fff; text-align:left; }
+.currency-table--container td { width:auto; padding:12px; font-size:1.4rem; line-height:1.6; text-align:right; white-space:nowrap; background:#fff; }
+.currency-table--container tbody tr:first-child th { border-top-left-radius:12px; }
+.currency-table--container tbody tr:first-child td:last-child { border-top-right-radius:12px; }
+.currency-table--container tbody tr:last-child th { border-bottom-left-radius:12px; }
+.currency-table--container tbody tr:last-child td:last-child { border-bottom-right-radius:12px; }
+.currency-table--container small { display:block; font-size:1rem; font-weight:400; margin-top:3px; }
+.variation { font-size:1.2rem!important; }.variation.down { color:#a33223; }.variation.up { color:#176a48; }
+.trend { width:12px; height:12px; margin-right:6px; vertical-align:middle; }
+.currency-table--date { width:100%; height:auto; padding:10px; text-align:center; }
+.currency-table--date p { margin:0; }
+button { border:1px solid #c97716; padding:10px 14px; border-radius:4px; background:#faf8f7; color:#6e3b00; font:inherit; font-size:1.2rem; font-weight:700; cursor:pointer; }
+button:disabled { opacity:.65; cursor:wait; }
+.error { padding:12px; font-size:1.3rem; line-height:1.6; background:#fff0e5; border-left:3px solid #b34b26; }
+.loading { font-size:1.4rem; padding:20px 0; }
+.product-detail--card { height:auto; min-height:150px; }
+.product--card-body { color:#bdb8b3; }
+.bitcoin-img-container { background-image:url('/assets/imgs/bitcoinbaby2x.jpg'); }
+footer { display:flex; align-items:center; justify-content:center; gap:24px; padding:32px 16px; font-size:1.2rem; line-height:1.7; background:#f7931a; }
+footer a { color:#201e1c; }
+.skip { position:absolute; left:-9999px; }.skip:focus { left:12px; top:12px; z-index:10; padding:12px; background:white; font-size:1.4rem; }
+a:focus-visible, button:focus-visible { outline:3px solid #145d96; outline-offset:4px; }
+#cotizaciones { scroll-margin-top:24px; }
+@media(max-width:400px) { .currency-table--container tbody th,.currency-table--container td { padding:10px 6px; font-size:1.3rem; } .trend { margin-right:3px; width:10px; } footer { flex-wrap:wrap; } }
+@media(max-width:560px) { header img { justify-self:center; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }

@@ -1,8 +1,8 @@
 /*
 1. Posicionamiento.
 2. Modelo de caja.
-3. TipografÃ­a.
-4. VisualizaciÃ³n.
+3. Tipografía.
+4. Visualización.
 5. Otros
 */
 
@@ -173,6 +173,7 @@ header img {
 }
 
 .main-table-container {
+    overflow-y: auto;
     width: 90%;
     min-width: 230px;
     max-width: 300px;
@@ -182,6 +183,7 @@ header img {
 }
 
 .currency-table--container td {
+
     width: 50%;
     font-size: 1.6rem;
     font-weight: 500;
@@ -214,7 +216,7 @@ header img {
     color: #757575
 }
 
-.currency-table--container .down {
+.currency-table--container span.down {
     display: inline-block;
     width: 15px;
     height: 15px;
@@ -339,47 +341,3 @@ header img {
     text-align: center;
     color: var(--just-white);
 }
-
-
-
-
-
-
-body { background: var(--off-white); color: var(--warm-black); }
-header { display:flex; align-items:center; justify-content:flex-start; }
-header img { margin:48px auto 0; }
-.header--title-container { margin:32px auto 0; height:auto; }
-.header--title-container p { margin-top:20px; }
-.header--title-container .header--button { top:auto; bottom:-24px; margin:0; box-shadow:0 4px 8px #59491e33; }
-.main-exchange-container { padding-bottom:0; }
-.main-exchange-container .backgroundImg { margin-bottom:30px; }
-.main-exchange-container--title p { margin-bottom:20px; }
-.quotes { max-width:760px; margin:0 auto 80px; padding:24px; scroll-margin-top:24px; }
-.quotes-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:16px; }
-.eyebrow { font-size:1.1rem; font-weight:700; letter-spacing:2px; color:#935008; }
-.quotes h2 { font-size:2.8rem; }
-.quotes p { font-size:1.4rem; line-height:1.7; }
-button { font:inherit; font-size:1.4rem; font-weight:700; padding:12px 18px; border:1px solid #b46304; border-radius:5px; background:white; cursor:pointer; color:#6f3c06; }
-button:disabled { opacity:.65; cursor:wait; }
-.table-scroll { overflow-x:auto; margin-top:24px; border:1px solid #eee4db; border-radius:12px; background:white; }
-table { width:100%; border-collapse:collapse; font-size:1.5rem; text-align:left; }
-caption { text-align:left; padding:16px; color:#666; font-size:1.2rem; }
-th,td { padding:16px; border-bottom:1px solid #f0e9e2; }
-thead { background:#fff2e2; color:#6f3c06; font-size:1.2rem; }
-tbody td { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
-small { display:block; font-size:1.1rem; font-weight:400; color:#666; }
-.up { color:#176a48; }.down { color:#ad3324; }
-.updated { padding:16px; background:#fff2e2; }
-.source { margin-top:16px; color:#666; }
-a { color:inherit; }
-.error { padding:16px; border-left:4px solid #b53f20; background:#fff0e9; margin:16px 0; }
-.products-cards-container { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); max-width:900px; margin:auto; padding-bottom:28px; }
-.product-detail--title h2 { font-size:2.4rem; margin-bottom:12px; }
-.product-detail--card { min-width:0; height:auto; min-height:170px; }
-.product--card-title { margin-left:0; }.product--card-body { color:#bdb8b3; }
-.bitcoin-img-container { background-image:url('/assets/imgs/bitcoinbaby2x.jpg'); min-height:320px; }
-footer { display:flex; align-items:center; justify-content:center; gap:40px; padding:40px 24px; background:#f7931a; font-size:1.3rem; }
-footer img { object-fit:contain; }
-.skip { position:absolute; left:-9999px; }.skip:focus { left:12px; top:12px; z-index:10; background:white; padding:10px; font-size:1.4rem; }
-a:focus-visible,button:focus-visible { outline:3px solid #1a65a2; outline-offset:4px; }
-@media(max-width:560px) { .products-cards-container { grid-template-columns:1fr; } .quotes { padding:20px 12px; } th,td { padding:12px 8px; font-size:1.3rem; } footer { flex-wrap:wrap; gap:20px; } }

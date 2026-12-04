@@ -13,10 +13,10 @@ export default function App() {
     <header><img src="/assets/imgs/logo.svg" alt="Batabit" width="151" height="24" />
       <div className="header--title-container"><h1>La próxima revolución en el intercambio de criptomonedas</h1>
         <p>Batabit te ayuda a navegar entre los diferentes precios y tendencias.</p>
-        <a href="#cotizaciones" className="header--button">Ver cotizaciones <span aria-hidden="true">↓</span></a></div>
+        <a href="#cotizaciones" className="header--button">Ver cotizaciones <span aria-hidden="true"></span></a></div>
     </header>
     <main><section className="main-exchange-container"><div className="backgroundImg" aria-hidden="true"></div>
-      <div className="main-exchange-container--title"><h2>Visibilizamos las tasas de cambio.</h2><p>Consultá precios y tendencias del mercado de criptomonedas.</p></div></section>
+      <div className="main-exchange-container--title"><h2>Visibilizamos todas las tasas de cambio.</h2><p>Traemos información de Crypto.com sobre las monedas más importantes del mundo.</p></div></section>
       <CryptoTable />
       <section className="main-product-detail"><span className="product-detail--batata-logo" aria-hidden="true"></span>
         <div className="product-detail--title"><h2>Información simple, en un solo lugar.</h2><p>Conocé el mercado antes de tomar decisiones.</p></div>
