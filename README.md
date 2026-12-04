@@ -1,70 +1,31 @@
-# Getting Started with Create React App
+# TP5 Â· Batabit
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[Sitio publicado](https://stunning-fenglisu-ea13eb.netlify.app/)
 
-## Available Scripts
+SPA en React para ProgramaciÃ³n Avanzada 2024. Adapta el diseÃ±o de [Batabit indicado por la cÃ¡tedra](https://github.com/erneledesma/bataApp-uxui-2021), cuyos recursos se conservan en `public/assets`.
 
-In the project directory, you can run:
+Muestra cotizaciones dinÃ¡micas de Bitcoin, Ethereum, Ripple y Stellar desde la API pÃºblica de Crypto.com Exchange. Se consulta al abrir la pÃ¡gina, cada 60 segundos y mediante el botÃ³n Actualizar. No requiere token ni permite operaciones de compra.
 
-### `npm start`
+Los pares son BTC_USDT, ETH_USDT, XRP_USDT y XLM_USDT. Los precios estÃ¡n expresados en **USDT**, no en pesos ni en dÃ³lares estadounidenses. `a` representa el precio del Ãºltimo intercambio; `c` es la variaciÃ³n decimal de 24 horas y se multiplica por 100; `t` es la fecha del dato. Si la API falla, se informa el error y se identifica cualquier dato conservado como posiblemente desactualizado.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Ejecutar
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Node 24 recomendado.
 
-### `npm test`
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Netlify ejecuta `npm run build` y publica `dist`. `netlify.toml` incluye esa configuraciÃ³n. No se necesitan variables secretas.
 
-### `npm run build`
+## Archivos
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- `src/App.jsx`: secciones del sitio y tarjetas informativas.
+- `src/components/CryptoTable.jsx`: estado de React, consulta, actualizaciÃ³n y tabla.
+- `src/api.js`: peticiÃ³n HTTP y conversiÃ³n de los datos de Crypto.com.
+- `src/App.css`: estilos del diseÃ±o original y ajustes responsive.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[DocumentaciÃ³n de Crypto.com](https://exchange-developer.crypto.com/exchange/v1/docs/api/rest-single-page/). Endpoint: `https://api.crypto.com/exchange/v1/public/get-tickers`.
